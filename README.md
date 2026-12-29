@@ -1,20 +1,48 @@
-# Hi, I'm Ahmed Mahmoud 👋
+<div align="center">
 
-**Application Support Engineer** working with enterprise tax technology systems, with a strong focus on **automation, SQL Server, and software architecture**. I enjoy turning repetitive operational work into clean **Python & Bash** pipelines and applying **system design & ML/NLP** concepts in practical projects.
+# Hi there! I'm Ahmed Mahmoud 👋
 
-## 🚀 Current Focus
-- **Software Architecture & System Design** (non-functional requirements, scalability, reliability)
-- **Backend Engineering** with **Python** & **FastAPI**
-- **Applied Machine Learning & NLP** (PyTorch, HuggingFace Transformers, RAG)
+**Application Support Engineer · Python & Bash Automation · Software Architecture · Applied ML & NLP**
+
+[LinkedIn](https://www.linkedin.com/in/ahmad-mahmoud10/) · [GitHub](https://github.com/AhmedSw10)
+
+</div>
+
+## 🧑‍💻 About Me
+
+```yaml
+name: Ahmed Mahmoud
+role: Application Support Engineer
+location: Cairo, Egypt
+focus:
+  - Enterprise Tax Technology Systems & SQL Server
+  - Workflow Automation (Python & Bash)
+  - Software Architecture & System Design
+  - Applied Machine Learning, NLP & RAG
+framework: SS-DAC (Speed, Scale, Durability, Availability, Cost)
+```
+
+I work in **Application Support** on enterprise tax technology systems, combining **SQL Server**, **Laravel log analysis**, and **Python/Bash automation** to turn repetitive operational tasks into reliable workflows. Currently deepening my hands-on skills in **FastAPI**, **Software Architecture**, and **applied ML/NLP**.
+
+## 🚀 Featured Highlights
+
+- **⚙️ Automated Laravel Log & Reporting Pipeline:** Built Bash (`error_summary.sh`) and Python (`generate_dashboard.py`) scripts to parse daily Laravel error logs and automatically generate 5-day interactive Excel dashboards.
+- **🏗️ SS-DAC System Design Framework:** Created a practical mental model for evaluating non-functional architecture requirements — **Speed, Scale, Durability, Availability, and Cost**.
+- **🤖 Local ML & RAG Lab:** Experimenting with HuggingFace Transformers (NER, Sentiment Analysis, QA), PyTorch, and Ollama in local Python workflows.
 
 ## 🛠️ Tech Stack & Tools
-- **Languages & Scripting:** Python, Bash, SQL, C# (ASP.NET MVC)
-- **Data & Databases:** SQL Server (SSMS), Pandas, Scikit-Learn, Jupyter Notebook
-- **Automation & Ops:** Laravel Log Analysis, Automated Reporting Dashboards, Git, PowerShell, Linux/Bash
-- **AI / ML:** PyTorch, HuggingFace Transformers, Ollama
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Scripting** | `Python` · `Bash` · `SQL` · `C#` |
+| **Backend & Databases** | `FastAPI` · `SQL Server (SSMS)` · `ASP.NET MVC` |
+| **Data & AI / ML** | `PyTorch` · `HuggingFace Transformers` · `Pandas` · `Scikit-Learn` · `Jupyter` · `Ollama` |
+| **Automation & Ops** | `Laravel Log Analysis` · `Git` · `Linux` · `PowerShell` · `VS Code` |
 
 ## 🎓 Certifications
+
 - **Data Science Specialization** — Johns Hopkins University (Coursera)
 
-## 📫 Connect with Me
-- **LinkedIn:** [ahmad-mahmoud10](https://www.linkedin.com/in/ahmad-mahmoud10/)
+## 🤝 Let's Connect
+
+Always open to discussing **automation, software architecture, system design, and practical AI/ML** — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ahmad-mahmoud10/).
